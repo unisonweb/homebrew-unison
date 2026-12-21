@@ -38,6 +38,7 @@ class UnisonLanguage < Formula
 
   def install
     libexec.install "unison/unison"
+    libexec.install "unison/unisonrt"
     pkgshare.install "ui"
 
     (bin/"ucm").write <<~EOS
